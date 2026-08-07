@@ -1,0 +1,112 @@
+body {
+  background-color: #eef1f8;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  padding: 12px 24px;
+  background: linear-gradient(90deg, #4e54c8, #8f94fb) !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #ffffff !important;
+}
+
+.nav-link {
+  font-weight: 500;
+  color: #f0f0f0 !important;
+  transition: color 0.2s ease;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  color: #ffe066 !important;
+}
+
+/* Page headings */
+h2 {
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* User List table container */
+.container {
+  margin-top: 30px;
+}
+
+.table {
+  background-color: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.table thead {
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  color: #ffffff;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f4ff;
+}
+
+/* Buttons */
+.btn-danger {
+  border-radius: 6px;
+  background-color: #ff5c5c;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #e63946;
+}
+
+.btn-primary {
+  border-radius: 6px;
+  padding: 10px 26px;
+  font-weight: 600;
+  background: linear-gradient(90deg, #4e54c8, #8f94fb);
+  border: none;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Add User form - centered */
+.add-user-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+
+form {
+  background-color: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 480px;
+}
+
+.form-label {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.form-control {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-control:focus {
+  border-color: #4e54c8;
+  box-shadow: 0 0 0 0.15rem rgba(78,84,200,0.2);
+}
